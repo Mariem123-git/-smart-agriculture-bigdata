@@ -1,0 +1,2 @@
+﻿journalier	mensuel	pluie
+200900	6600	550
