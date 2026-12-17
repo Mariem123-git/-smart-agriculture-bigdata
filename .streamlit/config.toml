@@ -1,0 +1,11 @@
+# Thème AgriMaroc : à la racine du dépôt (Streamlit lit .streamlit/ depuis le dossier de lancement).
+[theme]
+base = "light"
+primaryColor = "#2A47C9"
+backgroundColor = "#F6F8F7"
+secondaryBackgroundColor = "#E8EEEB"
+textColor = "#14263A"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
