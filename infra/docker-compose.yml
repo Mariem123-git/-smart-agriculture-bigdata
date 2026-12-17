@@ -171,6 +171,26 @@
     networks:
       - bigdata-net
     restart: unless-stopped
+  # =========================
+  # MYSQL - RESTITUTION
+  # =========================
+  mysql:
+    image: mysql:8.4
+    container_name: agrimaroc-mysql
+    hostname: mysql
+    environment:
+      MYSQL_DATABASE: agrimaroc
+      MYSQL_USER: agrimaroc
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - bigdata-net
+    restart: unless-stopped
+
 networks:
   bigdata-net:
     driver: bridge
@@ -180,3 +200,4 @@ volumes:
   datanode1_data:
   datanode2_data:
   kafka_data:
+  mysql_data:
