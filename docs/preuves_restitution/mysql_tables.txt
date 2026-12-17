@@ -1,0 +1,7 @@
+﻿Tables_in_agrimaroc
+et0_journalier
+et0_mensuel
+imports_snapshots
+metriques_modele
+pluie_annuelle
+predictions_et0
