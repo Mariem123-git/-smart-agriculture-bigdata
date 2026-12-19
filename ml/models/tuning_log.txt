@@ -1,0 +1,21 @@
+[1] train=164300 val=18250 | 15 variables
+[2] 9 essais (le 1er = reglage actuel de train_model.py)
+  essai  0 random_forest  val RMSE=0.7577 MAE=0.5263 R2=0.8260 | train RMSE=0.6595 | 68.0s | {'numTrees': 80, 'maxDepth': 10}
+  essai  1 random_forest  val RMSE=0.7796 MAE=0.5472 R2=0.8158 | train RMSE=0.7130 | 12.0s | {'numTrees': 50, 'maxDepth': 6, 'minInstancesPerNode': 10, 'featureSubsetStrategy': 'sqrt', 'subsamplingRate': 0.7}
+  essai  2 random_forest  val RMSE=0.7889 MAE=0.5514 R2=0.8114 | train RMSE=0.7156 | 30.3s | {'numTrees': 100, 'maxDepth': 6, 'minInstancesPerNode': 1, 'featureSubsetStrategy': 'all', 'subsamplingRate': 0.7}
+  essai  3 random_forest  val RMSE=0.7794 MAE=0.5472 R2=0.8159 | train RMSE=0.7130 | 15.2s | {'numTrees': 50, 'maxDepth': 6, 'minInstancesPerNode': 5, 'featureSubsetStrategy': 'sqrt', 'subsamplingRate': 1.0}
+  essai  4 random_forest  val RMSE=0.7662 MAE=0.5341 R2=0.8221 | train RMSE=0.6912 | 18.8s | {'numTrees': 50, 'maxDepth': 8, 'minInstancesPerNode': 20, 'featureSubsetStrategy': 'sqrt', 'subsamplingRate': 0.85}
+  essai  5 random_forest  val RMSE=0.7891 MAE=0.5519 R2=0.8113 | train RMSE=0.7162 | -3539.6s | {'numTrees': 200, 'maxDepth': 6, 'minInstancesPerNode': 5, 'featureSubsetStrategy': 'all', 'subsamplingRate': 0.85}
+  essai  6 random_forest  val RMSE=0.7682 MAE=0.5350 R2=0.8212 | train RMSE=0.6896 | 3770.5s | {'numTrees': 200, 'maxDepth': 8, 'minInstancesPerNode': 5, 'featureSubsetStrategy': '0.7', 'subsamplingRate': 0.7}
+  essai  7 random_forest  val RMSE=0.7574 MAE=0.5258 R2=0.8262 | train RMSE=0.6112 | 81.6s | {'numTrees': 50, 'maxDepth': 12, 'minInstancesPerNode': 1, 'featureSubsetStrategy': '0.7', 'subsamplingRate': 0.85}
+  essai  8 random_forest  val RMSE=0.7775 MAE=0.5453 R2=0.8168 | train RMSE=0.7103 | 62.6s | {'numTrees': 200, 'maxDepth': 6, 'minInstancesPerNode': 20, 'featureSubsetStrategy': 'onethird', 'subsamplingRate': 0.85}
+[3] Top 5 (RMSE validation 2024, mm/jour)
+  0.7574  MAE=0.5258  R2=0.8262  ecart val-train=+0.146  random_forest {'numTrees': 50, 'maxDepth': 12, 'minInstancesPerNode': 1, 'featureSubsetStrategy': '0.7', 'subsamplingRate': 0.85}
+  0.7577  MAE=0.5263  R2=0.8260  ecart val-train=+0.098  random_forest {'numTrees': 80, 'maxDepth': 10}
+  0.7662  MAE=0.5341  R2=0.8221  ecart val-train=+0.075  random_forest {'numTrees': 50, 'maxDepth': 8, 'minInstancesPerNode': 20, 'featureSubsetStrategy': 'sqrt', 'subsamplingRate': 0.85}
+  0.7682  MAE=0.5350  R2=0.8212  ecart val-train=+0.079  random_forest {'numTrees': 200, 'maxDepth': 8, 'minInstancesPerNode': 5, 'featureSubsetStrategy': '0.7', 'subsamplingRate': 0.7}
+  0.7775  MAE=0.5453  R2=0.8168  ecart val-train=+0.067  random_forest {'numTrees': 200, 'maxDepth': 6, 'minInstancesPerNode': 20, 'featureSubsetStrategy': 'onethird', 'subsamplingRate': 0.85}
+    Reglage actuel : RMSE val=0.7577 | meilleur : 0.7574 (+0.03 %)
+[4] Modele final (train+val) sur test 2025 (mesure unique) : MAE=0.4857 RMSE=0.6779 R2=0.8729
+[5] Sauvegarde -> hdfs://namenode:8020/data/meteo/ml/model_et0_tuned | rechargement identique : True
+[6] Resultats -> hdfs://namenode:8020/data/meteo/ml/resultats_tuning
